@@ -1,0 +1,243 @@
+export const questions = [
+  {
+    category: "JavaScript",
+    question: "Inside which HTML element do we put the JavaScript?",
+    options: ["<javascript>", "<script>", "<undefined>", "<js>"],
+    answer: "<script>",
+  },
+
+  {
+    category: "HTML",
+    question: "What does HTML stand for?",
+    options: [
+      "Hyper Text Markup Language",
+      "High Tech Modern Language",
+      "Hyperlinks and Text Markup Language",
+      "Home Tool Markup Language",
+    ],
+    answer: "Hyper Text Markup Language",
+  },
+  {
+    category: "HTML",
+    question: "Which tag is used to create a hyperlink?",
+    options: ["<a>", "<link>", "<href>", "<url>"],
+    answer: "<a>",
+  },
+  {
+    category: "Math",
+    question: "What is 2 + 3?",
+    options: ["4", "5", "6", "7"],
+    answer: "5",
+  },
+  {
+    category: "Math",
+    question: "How many sides does a triangle have?",
+    options: ["2", "3", "4", "5"],
+    answer: "3",
+  },
+  {
+    category: "HTML",
+    question: "What is the correct HTML element for the largest heading?",
+    options: ["<h1>", "<heading>", "<h6>", "<head>"],
+    answer: "<h1>",
+  },
+  {
+    category: "HTML",
+    question: "Which tag is used to embed an image in HTML?",
+    options: ["<img>", "<image>", "<picture>", "<src>"],
+    answer: "<img>",
+  },
+  {
+    category: "Math",
+    question: "Convert 0.75 to a fraction in simplest form.",
+    options: ["1/4", "3/4", "2/3", "75/100"],
+    answer: "3/4",
+  },
+  {
+    category: "Math",
+    question: "What is the perimeter of a square with side length 6?",
+    options: ["12", "24", "36", "30"],
+    answer: "24",
+  },
+  {
+    category: "HTML",
+    question: "Which element is used to define a paragraph?",
+    options: ["<p>", "<para>", "<paragraph>", "<text>"],
+    answer: "<p>",
+  },
+  {
+    category: "HTML",
+    question: "What is the correct HTML for creating a line break?",
+    options: ["<br>", "<lb>", "<break>", "<newline>"],
+    answer: "<br>",
+  },
+  {
+    category: "Math",
+    question: "If you divide 12 by 3, what do you get?",
+    options: ["2", "3", "4", "6"],
+    answer: "4",
+  },
+  {
+    category: "Math",
+    question: "Which number comes next: 2, 4, 6, ___?",
+    options: ["7", "8", "9", "10"],
+    answer: "8",
+  },
+  {
+    category: "Math",
+    question: "What is the missing number: 5 + ___ = 9?",
+    options: ["2", "3", "4", "5"],
+    answer: "4",
+  },
+  {
+    category: "Math",
+    question: "How many sides does a square have?",
+    options: ["3", "4", "5", "6"],
+    answer: "4",
+  },
+  {
+    category: "HTML",
+    question:
+      "Which attribute is used to specify a unique ID for an HTML element?",
+    options: ["id", "class", "name", "unique"],
+    answer: "id",
+  },
+  {
+    category: "Math",
+    question: "What is 15% of 200?",
+    options: ["15", "20", "30", "45"],
+    answer: "30",
+  },
+  {
+    category: "HTML",
+    question: "Which tag is used to create an unordered list?",
+    options: ["<ul>", "<ol>", "<li>", "<list>"],
+    answer: "<ul>",
+  },
+  {
+    category: "Math",
+    question: "If a pizza has 8 slices and you eat 3, how many are left?",
+    options: ["3", "4", "5", "6"],
+    answer: "5",
+  },
+  {
+    category: "English",
+    question: "What is the opposite of 'happy'?",
+    options: ["sad", "angry", "excited", "tired"],
+    answer: "sad",
+  },
+  {
+    category: "HTML",
+    question: "What does the 'alt' attribute in an <img> tag do?",
+    options: [
+      "Provides alternative text if the image fails to load",
+      "Adjusts image alignment",
+      "Specifies image height",
+      "Changes image source",
+    ],
+    answer: "Provides alternative text if the image fails to load",
+  },
+  {
+    category: "English",
+    question: "What is the first sound in the word 'apple'?",
+    options: ["B", "C", "A", "D"],
+    answer: "A",
+  },
+  {
+    category: "English",
+    question: "Which one is a color?",
+    options: ["Run", "Happy", "Blue", "Jump"],
+    answer: "Blue",
+  },
+  {
+    category: "React",
+    question: "What is React?",
+    options: [
+      "A JavaScript library for building user interfaces",
+      "A programming language",
+      "A database management system",
+      "A CSS framework",
+    ],
+    answer: "A JavaScript library for building user interfaces",
+  },
+  {
+    category: "English",
+    question: "Which word means the opposite of 'big'?",
+    options: ["Large", "Small", "Huge", "Giant"],
+    answer: "Small",
+  },
+
+  {
+    category: "React",
+    question: "Which hook is used to manage state in functional components?",
+    options: ["useState", "useEffect", "useContext", "useReducer"],
+    answer: "useState",
+  },
+  {
+    category: "JavaScript",
+    question: "What is the output of `typeof null`?",
+    options: ["object", "null", "undefined", "number"],
+    answer: "object",
+  },
+  {
+    category: "English",
+    question: "What do you call the place where you borrow books?",
+    options: ["School", "Library", "Park", "Zoo"],
+    answer: "Library",
+  },
+  {
+    category: "English",
+    question: "Which word means 'very big'?",
+    options: ["Small", "Giant", "Short", "Tiny"],
+    answer: "Giant",
+  },
+  {
+    category: "English",
+    question: "What is the opposite of 'day'?",
+    options: ["Morning", "Night", "Noon", "Evening"],
+    answer: "Night",
+  },
+  {
+    category: "React",
+    question: "What hook is used to manage state?",
+    options: ["useEffect", "useState", "useRef", "useReducer"],
+    answer: "useState",
+  },
+  {
+    category: "English",
+    question: "How many vowels are in 'elephant'?",
+    options: ["2", "3", "4", "5"],
+    answer: "3",
+  },
+  {
+    category: "English",
+    question: "Which word is the odd one out?",
+    options: ["Jump", "Hop", "Skip", "Chair"],
+    answer: "Chair",
+  },
+  {
+    category: "HTML",
+
+    question: "Which tag is used for inserting an image?",
+    options: ["<img>", "<src>", "<image>", "<picture>"],
+    answer: "<img>",
+  },
+  {
+    category: "React",
+
+    question: "What is JSX?",
+    options: [
+      "A JavaScript syntax extension",
+      "A template engine",
+      "A CSS preprocessor",
+      "A backend framework",
+    ],
+    answer: "A JavaScript syntax extension",
+  },
+  {
+    category: "React",
+    question: "How do you pass data from parent to child component?",
+    options: ["Using props", "Using state", "Using refs", "Using context"],
+    answer: "Using props",
+  },
+];
